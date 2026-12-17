@@ -1,0 +1,21 @@
+<button (click)="saveButtonClicked()">グリッドの状態を保存する</button>
+<button (click)="restoreButtonClicked()">グリッドの状態を復元する</button>
+<div class="grid__wrapper">
+  <igx-tree-grid #treeGrid [id]="treeGridId" igxGridState
+      primaryKey="Name"
+      [data]="localData"
+      childDataKey="Employees"
+      displayDensity="cosy"
+      width="98%" height="800px" 
+      [autoGenerate]="false"
+      [rowSelection]="'multiple'"
+      [paging]="true"
+      [allowFiltering]="true"
+      [columnHiding]="true"
+      [columnPinning]="true">
+      <igx-column field="Name" dataType="string" [sortable]="true" [editable]="true" [movable]="true" [resizable]="true" [hasSummary]="true"></igx-column>
+      <igx-column field="HireDate" dataType="date" [sortable]="true" [editable]="true" [movable]="true" [resizable]="true"></igx-column>
+      <igx-column field="Age" dataType="number" [sortable]="true" [editable]="true" [movable]="true" [resizable]="true"></igx-column>
+
+    </igx-tree-grid>
+</div>
